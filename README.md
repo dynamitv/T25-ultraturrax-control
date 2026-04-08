@@ -1,5 +1,5 @@
 Simple controller for the Ultra Torrax 25 mini 
-
+"""
 Usage example:
     # Serial / USB
     with T25MiniController.from_serial("COM3") as disperser:
@@ -7,11 +7,6 @@ Usage example:
         disperser.set_speed(15000)
         time.sleep(30)
         disperser.stop()
- 
-    # Ethernet
-    with T25MiniController.from_ethernet("192.168.1.50") as disperser:
-        disperser.start()
-        disperser.set_speed(10000)
 """
 
 and commands:
